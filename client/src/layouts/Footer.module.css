@@ -1,0 +1,227 @@
+footer {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #333;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Download Section */
+.downloadSection {
+  background-color: #2563eb;
+  color: white;
+  padding: 3rem 0;
+}
+
+.downloadContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.downloadText {
+  flex: 1;
+}
+
+.downloadText h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.downloadText p {
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+.storeButtons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  align-items: center;
+}
+
+.appStoreBtn,
+.googlePlayBtn {
+  display: block;
+  height: 45px;
+  width: auto;
+}
+
+.appStoreBtn img,
+.googlePlayBtn img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+.appImage {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.appImage img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Footer Links Section */
+.linksSection {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  padding: 3rem 0;
+}
+
+.footerColumns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footerColumn {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footerColumn h3 {
+  color: white;
+  font-size: 1.25rem;
+  margin-bottom: 1.25rem;
+  font-weight: 600;
+}
+
+.footerColumn p {
+  margin-bottom: 1.5rem;
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+.footerColumn ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerColumn ul li {
+  margin-bottom: 0.75rem;
+}
+
+.footerColumn ul li a {
+  color: #e2e8f0;
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.footerColumn ul li a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.socialIcons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  transition: background-color 0.2s;
+}
+
+.socialIcons a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.contactList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.contactList li span {
+  display: flex;
+  align-items: center;
+  color: #2563eb;
+  margin-top: 0.25rem;
+}
+
+/* Copyright Section */
+.copyrightSection {
+  background-color: #0a0f1a;
+  color: #94a3b8;
+  padding: 1.5rem 0;
+  font-size: 0.875rem;
+}
+
+.copyrightContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.legalLinks {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.legalLinks a {
+  color: #94a3b8;
+  text-decoration: none;
+}
+
+.legalLinks a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .downloadContent {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .appImage {
+    justify-content: center;
+    margin-top: 2rem;
+  }
+
+  .storeButtons {
+    justify-content: center;
+  }
+
+  .footerColumns {
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+
+  .copyrightContent {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .legalLinks {
+    justify-content: center;
+    margin-top: 0.5rem;
+  }
+}

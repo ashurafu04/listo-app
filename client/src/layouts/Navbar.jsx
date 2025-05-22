@@ -1,6 +1,6 @@
-import logo from '../assets/listo-logo.png';
-import styles from './Navbar.module.css';
-import { Link, NavLink } from 'react-router-dom';
+import logo from "../assets/listo-logo.png";
+import styles from "./Navbar.module.css";
+import { Link, NavLink } from "react-router-dom";
 
 const Navbar = () => {
   return (
@@ -10,28 +10,69 @@ const Navbar = () => {
       </Link>
 
       <div className={styles.navLinks}>
-        <NavLink to="/" className={({ isActive }) => isActive ? `${styles.navLink} ${styles.active}` : styles.navLink}>Home</NavLink>
-        <NavLink to="/categories" className={({ isActive }) => isActive ? `${styles.navLink} ${styles.active}` : styles.navLink}>Categories</NavLink>
-        <NavLink to="/about" className={({ isActive }) => isActive ? `${styles.navLink} ${styles.active}` : styles.navLink}>About</NavLink>
-        <NavLink to="/contact" className={({ isActive }) => isActive ? `${styles.navLink} ${styles.active}` : styles.navLink}>Contact</NavLink>
+        <NavLink
+          to="/"
+          className={({ isActive }) =>
+            isActive ? `${styles.navLink} ${styles.active}` : styles.navLink
+          }
+        >
+          Home
+        </NavLink>
+        <NavLink
+          to="/categories"
+          className={({ isActive }) =>
+            isActive ? `${styles.navLink} ${styles.active}` : styles.navLink
+          }
+        >
+          Categories
+        </NavLink>
+        <NavLink
+          to="/about"
+          className={({ isActive }) =>
+            isActive ? `${styles.navLink} ${styles.active}` : styles.navLink
+          }
+        >
+          About
+        </NavLink>
+        <NavLink
+          to="/contact"
+          className={({ isActive }) =>
+            isActive ? `${styles.navLink} ${styles.active}` : styles.navLink
+          }
+        >
+          Contact
+        </NavLink>
       </div>
 
       <div className={styles.actions}>
-        <NavLink to="/favorites" className={styles.navLink} aria-label="Favorites" title="Favorites">
+        <NavLink
+          to="/favorites"
+          className={styles.navLink}
+          aria-label="Favorites"
+          title="Favorites"
+        >
           <i className="far fa-heart"></i>
         </NavLink>
-        <NavLink to="/notifications" className={styles.navLink} aria-label="Notifications" title="Notifications">
+        <NavLink
+          to="/notifications"
+          className={styles.navLink}
+          aria-label="Notifications"
+          title="Notifications"
+        >
           <i className="far fa-bell"></i>
         </NavLink>
-        <NavLink to="/login" className={styles.navLink}>Log in</NavLink>
-        <Link to="/" className={styles.postAd}>Post an Ad</Link>
+        <NavLink to="/login" className={styles.navLink}>
+          Log in
+        </NavLink>
+        <Link to="/" className={styles.postAd}>
+          Post an Ad
+        </Link>
       </div>
     </nav>
   );
 };
 
 export default Navbar;
-
 
 /*import logo from '../assets/listo-logo.png';
 import './Navbar.css';

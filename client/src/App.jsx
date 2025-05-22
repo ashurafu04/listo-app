@@ -1,18 +1,20 @@
 import { Routes, Route } from "react-router-dom";
-import HomePage from "./pages/HomePage"
-import Login1 from "./pages/Login";
+import HomePage from "./pages/HomePage";
+import Login from "./components/auth/Login";
+import Navbar from "./layouts/Navbar";
+import Footer from "./layouts/Footer";
+
 function App() {
-    return (
-        <div>
-            <Routes>
-                <Route path="/" element= { <HomePage /> } />
-                <Route path="/categories" element= { <HomePage /> } />
-                <Route path="/about" element= { <HomePage /> } />
-                <Route path="/contact" element= { <HomePage /> } />
-                <Route path="/login" element= { <Login1 /> } />
-            </Routes>
-        </div>
-    )
+  return (
+    <>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/login" element={<Login />} />
+      </Routes>
+      <Footer />
+    </>
+  );
 }
 
-export default App
+export default App;
