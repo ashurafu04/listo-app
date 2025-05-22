@@ -1,6 +1,9 @@
 import styles from "./Login.module.css";
+import { useNavigate } from "react-router-dom";
 
 const Login = () => {
+  const navigate = useNavigate();
+
   return (
     <div className={styles.container}>
       <div className={styles.loginCard}>
@@ -70,7 +73,12 @@ const Login = () => {
               Create an account to post your own ads, save favorites, and get
               personalized recommendations.
             </p>
-            <button className={styles.createBtn}>Create Account</button>
+            <button 
+              className={styles.createBtn} 
+              onClick={() => navigate('/signup')}
+            >
+              Create Account
+            </button>
           </div>
         </div>
       </div>
