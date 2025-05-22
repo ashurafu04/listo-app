@@ -1,7 +1,6 @@
 import styles from "../../layouts/Footer.module.css";
 import downApp from "../../assets/appStore.png";
 import downPlay from "../../assets/playStore.png";
-import mobileApp from "../../assets/mobileApp.png";
 
 const AppDownloadSection = () => {
   return (
@@ -33,10 +32,6 @@ const AppDownloadSection = () => {
                 />
               </a>
             </div>
-          </div>
-
-          <div className={styles.appImage}>
-            <img src={mobileApp} alt="Mobile App" width="250" height="450" />
           </div>
         </div>
       </div>

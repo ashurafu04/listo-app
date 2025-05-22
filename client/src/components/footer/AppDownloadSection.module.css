@@ -1,0 +1,107 @@
+.container {
+  padding: 3rem 2rem;
+  background-color: #2563eb;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.content {
+  max-width: 500px;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.description {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.storeButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: white;
+  color: #2563eb;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.storeButton:hover {
+  background-color: #f9fafb;
+  transform: translateY(-2px);
+}
+
+.storeIcon {
+  width: 24px;
+  height: 24px;
+}
+
+.appImage {
+  max-width: 300px;
+  height: auto;
+}
+
+@media (max-width: 992px) {
+  .container {
+    padding: 2.5rem 1.5rem;
+  }
+  
+  .title {
+    font-size: 1.5rem;
+  }
+  
+  .appImage {
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  
+  .content {
+    margin-bottom: 2rem;
+  }
+  
+  .buttons {
+    justify-content: center;
+  }
+  
+  .appImage {
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .buttons {
+    flex-direction: column;
+    width: 100%;
+    max-width: 200px;
+    margin: 0 auto;
+  }
+  
+  .storeButton {
+    width: 100%;
+    justify-content: center;
+  }
+}
