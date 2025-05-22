@@ -1,6 +1,7 @@
 footer {
   font-family: system-ui, -apple-system, sans-serif;
   color: #333;
+  font-size: 0.9rem;
 }
 
 .container {
@@ -14,14 +15,14 @@ footer {
 .downloadSection {
   background-color: #2563eb;
   color: white;
-  padding: 3rem 0;
+  padding: 1.5rem 0;
 }
 
 .downloadContent {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 2rem;
+  gap: 1.5rem;
 }
 
 .downloadText {
@@ -29,29 +30,29 @@ footer {
 }
 
 .downloadText h2 {
-  font-size: 1.8rem;
-  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
   font-weight: 600;
 }
 
 .downloadText p {
-  margin-bottom: 1.5rem;
-  font-size: 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
   opacity: 0.9;
-  line-height: 1.5;
+  line-height: 1.4;
 }
 
 .storeButtons {
   display: flex;
-  gap: 1rem;
-  margin-top: 1.5rem;
+  gap: 0.75rem;
+  margin-top: 1rem;
   align-items: center;
 }
 
 .appStoreBtn,
 .googlePlayBtn {
   display: block;
-  height: 45px;
+  height: 35px;
   width: auto;
 }
 
@@ -71,7 +72,7 @@ footer {
 .appImage img {
   max-width: 100%;
   height: auto;
-  border-radius: 10px;
+  border-radius: 8px;
   background-color: rgba(255, 255, 255, 0.1);
 }
 
@@ -79,13 +80,13 @@ footer {
 .linksSection {
   background-color: #0f172a;
   color: #e2e8f0;
-  padding: 3rem 0;
+  padding: 2rem 0;
 }
 
 .footerColumns {
   display: flex;
   flex-wrap: wrap;
-  gap: 2rem;
+  gap: 1.5rem;
 }
 
 .footerColumn {
@@ -93,17 +94,23 @@ footer {
   min-width: 200px;
 }
 
+.twoColumns {
+  display: flex;
+  gap: 2rem;
+}
+
 .footerColumn h3 {
   color: white;
-  font-size: 1.25rem;
-  margin-bottom: 1.25rem;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
   font-weight: 600;
 }
 
 .footerColumn p {
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
   opacity: 0.8;
-  line-height: 1.6;
+  line-height: 1.5;
+  font-size: 0.9rem;
 }
 
 .footerColumn ul {
@@ -113,7 +120,7 @@ footer {
 }
 
 .footerColumn ul li {
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.5rem;
 }
 
 .footerColumn ul li a {
@@ -121,6 +128,7 @@ footer {
   text-decoration: none;
   opacity: 0.8;
   transition: opacity 0.2s;
+  font-size: 0.85rem;
 }
 
 .footerColumn ul li a:hover {
@@ -130,16 +138,16 @@ footer {
 
 .socialIcons {
   display: flex;
-  gap: 1rem;
-  margin-top: 1rem;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
 }
 
 .socialIcons a {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
   background-color: rgba(255, 255, 255, 0.1);
   color: white;
@@ -153,23 +161,24 @@ footer {
 .contactList li {
   display: flex;
   align-items: flex-start;
-  gap: 0.75rem;
-  margin-bottom: 1rem;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
 }
 
 .contactList li span {
   display: flex;
   align-items: center;
   color: #2563eb;
-  margin-top: 0.25rem;
+  margin-top: 0.15rem;
 }
 
 /* Copyright Section */
 .copyrightSection {
   background-color: #0a0f1a;
   color: #94a3b8;
-  padding: 1.5rem 0;
-  font-size: 0.875rem;
+  padding: 1rem 0;
+  font-size: 0.8rem;
 }
 
 .copyrightContent {
@@ -177,17 +186,18 @@ footer {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: 0.75rem;
 }
 
 .legalLinks {
   display: flex;
-  gap: 1.5rem;
+  gap: 1rem;
 }
 
 .legalLinks a {
   color: #94a3b8;
   text-decoration: none;
+  font-size: 0.8rem;
 }
 
 .legalLinks a:hover {
@@ -203,7 +213,7 @@ footer {
 
   .appImage {
     justify-content: center;
-    margin-top: 2rem;
+    margin-top: 1.5rem;
   }
 
   .storeButtons {
@@ -212,7 +222,12 @@ footer {
 
   .footerColumns {
     flex-direction: column;
-    gap: 2.5rem;
+    gap: 2rem;
+  }
+
+  .twoColumns {
+    flex-direction: column;
+    gap: 1.5rem;
   }
 
   .copyrightContent {
