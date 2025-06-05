@@ -1,0 +1,174 @@
+.aboutContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background: linear-gradient(to bottom, #f8fafc, #fff);
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 80px;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #2563eb11 0%, #2563eb05 100%);
+  border-radius: 24px;
+}
+
+.heroLogo {
+  height: 80px;
+  margin-bottom: 24px;
+  filter: drop-shadow(0 4px 6px rgba(37, 99, 235, 0.1));
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+
+.missionSection {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.missionSection h2 {
+  color: #0f172a;
+  font-size: 2.5rem;
+  margin-bottom: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.missionSection p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #64748b;
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+
+.statsSection {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin: 60px 0;
+  flex-wrap: wrap;
+  padding: 60px;
+  background: linear-gradient(135deg, #2563eb08 0%, #2563eb02 100%);
+  border-radius: 24px;
+}
+
+.statItem {
+  text-align: center;
+  position: relative;
+}
+
+.statItem::after {
+  content: '';
+  position: absolute;
+  right: -40px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 60%;
+  background: linear-gradient(to bottom, transparent, #2563eb20, transparent);
+}
+
+.statItem:last-child::after {
+  display: none;
+}
+
+.statNumber {
+  display: block;
+  font-size: 3.5rem;
+  font-weight: 800;
+  background: linear-gradient(to right, #2563eb, #1e40af);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+
+.statLabel {
+  color: #64748b;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.valuesSection {
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #2563eb08 0%, #2563eb02 100%);
+  border-radius: 24px;
+}
+
+.valuesSection h2 {
+  color: #0f172a;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .valuesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 40px 20px;
+    margin-bottom: 60px;
+  }
+
+  .heroLogo {
+    height: 60px;
+    margin-bottom: 20px;
+  }
+
+  .content {
+    gap: 60px;
+  }
+
+  .missionSection h2,
+  .valuesSection h2 {
+    font-size: 2rem;
+  }
+
+  .statsSection {
+    gap: 40px;
+    padding: 40px 20px;
+  }
+
+  .statNumber {
+    font-size: 2.5rem;
+  }
+
+  .statItem::after {
+    display: none;
+  }
+
+  .valuesGrid {
+    grid-template-columns: 1fr;
+  }
+}
