@@ -64,7 +64,7 @@ const Navbar = () => {
         <NavLink to="/login" className={styles.navLink}>
           Log in
         </NavLink>
-        <Link to="/" className={styles.postAd}>
+        <Link to="/post-ad" className={styles.postAd}>
           Post an Ad
         </Link>
       </div>

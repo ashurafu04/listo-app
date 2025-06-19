@@ -6,6 +6,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Navbar from "./layouts/Navbar";
 import Footer from "./layouts/Footer";
+import VehiculePage from "./pages/listing/vehicle";
 
 function App() {
   return (
@@ -17,6 +18,8 @@ function App() {
         <Route path="/signup" element={<Signup />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
+
+        <Route path="/post-ad" element={<VehiculePage />} />
       </Routes>
       <Footer />
     </>
