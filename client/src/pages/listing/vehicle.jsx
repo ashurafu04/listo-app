@@ -28,7 +28,7 @@ export default function VehiculePage() {
       {!listingData && (
         <ListingForm
           onSubmit={(data) => {
-            if (data.category === "vehicle") {
+            if (data.category === "vehicles") {
               setVehicleType(data.vehicle_type);
               handleListingSubmit(data);
             } else {
@@ -39,16 +39,16 @@ export default function VehiculePage() {
         />
       )}
 
-      {listingData && vehicleType === "car" && (
+      {listingData && vehicleType === "cars" && (
         <CarForm onSubmit={handleVehicleSubmit} />
       )}
-      {listingData && vehicleType === "bus" && (
+      {listingData && vehicleType === "buses" && (
         <BusForm onSubmit={handleVehicleSubmit} />
       )}
-      {listingData && vehicleType === "truck" && (
+      {listingData && vehicleType === "trucks" && (
         <TruckForm onSubmit={handleVehicleSubmit} />
       )}
-      {listingData && vehicleType === "motorcycle" && (
+      {listingData && vehicleType === "motorcycles" && (
         <MotorcycleForm onSubmit={handleVehicleSubmit} />
       )}
     </div>

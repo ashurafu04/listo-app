@@ -61,15 +61,15 @@ export default function ListingForm({ onSubmit }) {
       <div className={styles.inputGroup}>
         <select {...register("category")} className={styles.select} required>
           <option value="">-- Select Category --</option>
-          <option value="vehicle">Vehicle</option>
-          <option value="real_estate">Real Estate</option>
-          <option value="it_device">IT Devices</option>
-          <option value="land">Land</option>
-          <option value="other">Other</option>
+          <option value="vehicles">Vehicle</option>
+          <option value="real_estates">Real Estate</option>
+          <option value="it_devices">IT Devices</option>
+          <option value="lands">Land</option>
+          <option value="others">Other</option>
         </select>
       </div>
 
-      {selectedCategory === "vehicle" && (
+      {selectedCategory === "vehicles" && (
         <div className={styles.inputGroup}>
           <select
             {...register("vehicle_type")}
@@ -77,10 +77,10 @@ export default function ListingForm({ onSubmit }) {
             required
           >
             <option value="">-- Select Vehicle Type --</option>
-            <option value="car">Car</option>
-            <option value="bus">Bus</option>
-            <option value="truck">Truck</option>
-            <option value="motorcycle">Motorcycle</option>
+            <option value="cars">Car</option>
+            <option value="buses">Bus</option>
+            <option value="trucks">Truck</option>
+            <option value="motorcycles">Motorcycle</option>
           </select>
         </div>
       )}
