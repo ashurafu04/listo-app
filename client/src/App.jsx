@@ -6,7 +6,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Navbar from "./layouts/Navbar";
 import Footer from "./layouts/Footer";
-import VehiculePage from "./pages/listing/vehicle";
+import GeneralForm from "./pages/listing/GeneralForm";
 
 function App() {
   return (
@@ -19,7 +19,7 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
 
-        <Route path="/post-ad" element={<VehiculePage />} />
+        <Route path="/post-ad" element={<GeneralForm />} />
       </Routes>
       <Footer />
     </>

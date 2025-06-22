@@ -85,6 +85,22 @@ export default function ListingForm({ onSubmit }) {
         </div>
       )}
 
+      {selectedCategory === "real_estates" && (
+        <div className={styles.inputGroup}>
+          <select
+            {...register("real_estates_type")}
+            className={styles.select}
+            required
+          >
+            <option value="">-- Select Vehicle Type --</option>
+            <option value="apartments">Apartment</option>
+            <option value="studios">Studio</option>
+            <option value="houses">House</option>
+            <option value="villas">Villa</option>
+          </select>
+        </div>
+      )}
+
       <div className={styles.inputGroup}>
         <input
           {...register("images")}
