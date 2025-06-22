@@ -1,4 +1,4 @@
-import styles from "./VehicleForm.module.css";
+import styles from "../PrincipalFormsStyle.module.css";
 
 export default function VehicleForm({ register }) {
   return (

@@ -1,4 +1,4 @@
-import styles from "../vehicule/VehicleForm.module.css"; // ou un style dédié
+import styles from "../PrincipalFormsStyle.module.css";
 
 export default function RealEstatesForm({ register }) {
   return (
