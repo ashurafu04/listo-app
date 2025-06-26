@@ -93,6 +93,7 @@ export default function GeneralForm() {
             {
               headers: {
                 'Content-Type': 'multipart/form-data',
+                 Authorization: `Bearer ${accessToken}`,
               },
             }
           );

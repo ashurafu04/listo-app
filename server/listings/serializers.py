@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from .models import Listing, Category
+from .models import Listing, Category, Photo
 
 class ListingSerializer(serializers.ModelSerializer):
     category = serializers.SlugRelatedField(
@@ -21,3 +21,8 @@ class ListingSerializer(serializers.ModelSerializer):
             'category'
         ]
         read_only_fields = ['id', 'status', 'publication_date']
+
+class PhotoSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Photo
+        fields = ['id', 'image', 'listing']

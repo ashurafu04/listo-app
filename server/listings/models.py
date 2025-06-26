@@ -77,7 +77,7 @@ class Favorite(models.Model):
 
 # Photo Model
 class Photo(models.Model):
-    upload_folder = 'profile_photos'
+    upload_folder = 'listing_photos'
     image = models.ImageField(upload_to=unique_file_path, blank=True, null=True)
     listing = models.ForeignKey(
         Listing,
