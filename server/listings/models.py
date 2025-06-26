@@ -1,6 +1,7 @@
 from django.db import models
 from django.utils import timezone
 from users.models import CustomUser
+from config.utils import unique_file_path
 
 # Categorie Model
 class Category(models.Model):
@@ -76,7 +77,8 @@ class Favorite(models.Model):
 
 # Photo Model
 class Photo(models.Model):
-    image = models.ImageField(upload_to='listing_photos/', blank=True, null=True)
+    upload_folder = 'profile_photos'
+    image = models.ImageField(upload_to=unique_file_path, blank=True, null=True)
     listing = models.ForeignKey(
         Listing,
         on_delete=models.CASCADE,
