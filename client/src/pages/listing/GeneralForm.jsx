@@ -1,5 +1,6 @@
 import { useState } from "react";
 import ListingForm from "../../components/listing/ListingForm";
+import axios from 'axios';
 
 // ...autres véhicules
 import CarForm from "../../components/listing/vehicule/CarForm";
@@ -42,11 +43,80 @@ export default function GeneralForm() {
     setType(data.vehicle_type || data.real_estates_type || ""); 
   };
 
-  const handleDetailSubmit = (detailData) => {
+  const handleDetailSubmit = async (detailData) => {
     const fullForm = { ...listingData, ...detailData };
-    console.log("Formulaire complet :", fullForm);
+
+    const listingAppData = {
+      title: fullForm.title,
+      description: fullForm.description,
+      price: fullForm.price,
+      city: fullForm.city,
+      mode: fullForm.mode,
+      category: fullForm.category,
+    };
+
+    const otherAppData = {
+      brand: fullForm.brand,
+      model: fullForm.model,
+      year: fullForm.year,
+      color: fullForm.color,
+      condition: fullForm.condition,
+      body_type: fullForm.body_type,
+      doors: fullForm.doors,
+      mileage: fullForm.mileage,
+      fuel: fullForm.fuel,
+      horsepower: fullForm.horsepower,
+      transmission: fullForm.transmission,
+    };
+
+    try {
+      const accessToken = localStorage.getItem('accessToken');
+      const listingRes = await axios.post(
+        'http://localhost:8000/api/listings/', listingAppData, {
+          headers: {
+            Authorization: `Bearer ${accessToken}`,  // accessToken = token reçu au login
+          }
+        });
+
+      const listingId = listingRes.data.id;
+
+      // Envoi des images
+      if (fullForm.images && fullForm.images.length > 0) {
+        for (let i = 0; i < fullForm.images.length; i++) {
+          const formData = new FormData();
+          formData.append('image', fullForm.images[i]);
+          formData.append('listing', listingId);
+
+          await axios.post(
+            'http://localhost:8000/api/photos/',
+            formData,
+            {
+              headers: {
+                'Content-Type': 'multipart/form-data',
+              },
+            }
+          );
+        }
+      }
+
+      // Envoi des données secondaires vers la 2e app
+      await axios.post(
+        `http://localhost:8000/api/${fullForm.category}/`,
+        {
+          ...otherAppData,
+          listing: listingId,
+        }
+      );
+
+      console.log("Données envoyées avec succès.");
+    } catch (error) {
+      console.error("Erreur lors de l’envoi :", error);
+    }
   };
 
+
+
+  
   if (!listingData) {
     return <ListingForm onSubmit={handleListingSubmit} />;
   }

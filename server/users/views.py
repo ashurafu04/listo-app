@@ -3,6 +3,7 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 from rest_framework import status
 from rest_framework_simplejwt.tokens import RefreshToken
+from rest_framework.permissions import AllowAny
 
 from django.contrib.auth.hashers import make_password
 from .models import CustomUser
@@ -11,6 +12,7 @@ from .serializers import LoginSerializer
 
 @api_view(['POST'])
 def signup(request):
+    permission_classes = [AllowAny]
     data = request.data
     # recuperer l'image 
     profile_image = request.FILES.get('profileImage')
@@ -41,6 +43,7 @@ def signup(request):
 
 # login view
 class LoginView(APIView):
+    permission_classes = [AllowAny]
     def post(self, request):
         # Validation des données envoyées
         serializer = LoginSerializer(data=request.data)

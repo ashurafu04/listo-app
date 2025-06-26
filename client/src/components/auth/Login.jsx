@@ -21,7 +21,7 @@ const Login = () => {
   const handleSubmit = async () => {
     try {
       const response = await axios.post("http://localhost:8000/api/login/", formData);
-      localStorage.setItem("token", response.data.token);
+      localStorage.setItem("accessToken", response.data.access);
       navigate("/");
     } catch (error) {
       alert("Login failed");

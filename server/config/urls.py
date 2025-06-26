@@ -5,4 +5,5 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('it_devices.urls')),
     path('', include('users.urls')),
+    path('', include('listings.urls')),
 ]
